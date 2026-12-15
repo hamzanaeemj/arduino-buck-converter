@@ -85,8 +85,7 @@ EE-313 Power Electronics, Complex Engineering Problem.
 |---|---|
 | Abdul Muiz | Control firmware, project management |
 | Hassan Nadeem | Hardware assembly, gate drive |
-| Hamza Naeem Janjua | LTSpice simulation |
-| Huzaim Ali Khan | Research, component selection, documentation |
+| Hamza Naeem Janjua | Research, documentation, LTSpice simulation |
 
 ## License
 
