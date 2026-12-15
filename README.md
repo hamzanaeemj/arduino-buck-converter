@@ -31,7 +31,7 @@ Details and scope captures: [docs/testing.md](docs/testing.md).
 
 ## Circuit
 
-![Schematic](docs/images/schematic.png)
+![Schematic](docs/images/ltspice_schematic.png)
 
 See also the block diagram:
 
