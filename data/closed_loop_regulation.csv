@@ -1,0 +1,5 @@
+disturbance,vout_before_v,vout_after_v
+Input 10 V,4.99,4.98
+Input 7 V,4.99,4.98
+Load 47 ohm,4.99,4.99
+Load 10 ohm,4.99,4.97

@@ -1,0 +1,25 @@
+name: CI
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unit-test the PI controller
+        run: g++ -std=c++11 -Wall -Wextra -Werror tests/test_pi_controller.cpp -o pi_test && ./pi_test
+      - name: Check design calculations run
+        run: python3 tools/design_calc.py
+
+  compile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: arduino/compile-sketches@v1
+        with:
+          fqbn: arduino:avr:uno
+          sketch-paths: |
+            - firmware/closed_loop
+            - firmware/open_loop
+          libraries: |
+            - name: TimerOne

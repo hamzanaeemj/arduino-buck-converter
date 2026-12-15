@@ -1,0 +1,11 @@
+item,component,qty,estimated_cost_pkr,source
+1,Arduino Uno R3,1,900,Local market
+2,IRLZ44N N-channel MOSFET,1,70,Local market
+3,IR2110 gate driver (DIP-14),1,250,Local market
+4,1N5404 diode,2,40,Local market
+5,7.7 mH toroidal inductor (core and wire),1,320,Local market
+6,47 uF capacitor,2,40,Local market
+7,Resistors and 5.1 V Zener,1 set,50,Local market
+8,"47 ohm 10 W load resistor",1,150,Local market
+9,"Veroboard, terminal blocks, headers, wire",1 set,200,Local market
+10,12 V 1.5 A DC adapter,1,1200,Online vendor
